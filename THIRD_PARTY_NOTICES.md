@@ -1,0 +1,1 @@
+Original profile text and header graphics by Krishna Jha. MIT applies to original contributions. Project evidence is reused from the prepared portfolio candidates; source-project credits and component licenses remain applicable. The profile does not redistribute runtime dependencies.
