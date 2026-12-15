@@ -23,7 +23,7 @@ Security tools reflect coursework and controlled learning, not professional secu
 
 ## Featured projects
 
-Local verification is summarized below. Full architecture, reproducible commands and verification details are available in each repository.
+Each project has a passing hosted GitHub Actions verification run. Local verification is summarized below; full architecture, reproducible commands and local-versus-hosted evidence are available in each repository.
 
 ### [Cybersecurity Lab Portfolio](https://github.com/itzkjha/cybersecurity-lab-portfolio)
 
